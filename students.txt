@@ -1,0 +1,3 @@
+1001|Rajneesh|21|123456789|raj@gmail.com|Biotech|chennai|123456789|1
+1002|rahul|22|123456789|rr@gmail.com|EE|rajasthan|123456789|1
+1003|sahil|24|123|12|chem|xyz|123|1
